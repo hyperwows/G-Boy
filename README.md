@@ -1,0 +1,1 @@
+Hit The G-Boy! FINAL — Open public/index.html to play. Leaderboard stored in localStorage.
